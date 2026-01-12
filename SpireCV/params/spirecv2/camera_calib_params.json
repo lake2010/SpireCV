@@ -1,0 +1,4 @@
+{
+    "/CameraCalibrationNode/square_size": 24,
+    "/CameraCalibrationNode/output_file": "calib.json"
+}

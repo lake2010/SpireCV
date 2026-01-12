@@ -1,0 +1,6 @@
+{
+    "/GimbalCppNode/gimbal_type": "GX40",
+    "/GimbalCppNode/serial_potr": "/dev/ttyUSB1",
+    "/GimbalCppNode/net_ip": "192.168.1.99",
+    "/GimbalCppNode/udp_net_port": [51121,51121]
+}

@@ -1,0 +1,39 @@
+{
+    "/CameraNode/calibration_time": "2024-12-11 14:22:21",
+    "/CameraNode/image_width": 640,
+    "/CameraNode/image_height": 480,
+    "/CameraNode/flags": 3,
+    "/CameraNode/flags_description": "use_intrinsic_guess, fix_aspect_ratio",
+    "/CameraNode/camera_matrix": [
+        703.3114911152534,
+        0.0,
+        299.1517860552215,
+        0.0,
+        935.3364895921571,
+        206.95715147197916,
+        0.0,
+        0.0,
+        1.0
+    ],
+    "/CameraNode/distortion_coefficients": [
+        -0.09276871024067203,
+        1.105834592345438,
+        0.0005653406902169079,
+        -0.0009866356785947002,
+        -3.7923478329186953
+    ],
+    "/CameraNode/projection": [
+        703.3114911152534,
+        0.0,
+        299.1517860552215,
+        0.0,
+        0.0,
+        935.3364895921571,
+        206.95715147197916,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+    ]
+}

@@ -1,0 +1,34 @@
+#include <iostream>
+#include <string>
+// 包含SpireMS SDK头文件
+#include <sms_core.h>
+#include "sv2_gimbal_sms.h"
+
+using namespace std;
+
+
+const char *about = "Gimbal Demo";
+const char *keys =
+    "{@job_name      |<none> | The node's job name }"
+    "{@param_file    |<none> | GimbalCppNode's parameters }";
+
+int main(int argc, char *argv[])
+{
+    std::string job_name = "live";
+    std::string config = "";
+
+    if (argc < 2)
+    {
+        std::cout << "Please input SpireCV Config." << std::endl;
+    }
+    config = argv[1];
+    if (argc > 2)
+    {
+        job_name = argv[2];
+    }
+
+    sv2::GimbalCppNode node(job_name, config);
+    node.start();
+    node.join();
+    return 0;
+}

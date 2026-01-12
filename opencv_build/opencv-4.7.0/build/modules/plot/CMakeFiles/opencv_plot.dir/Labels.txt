@@ -1,0 +1,19 @@
+# Target labels
+ Extra
+ opencv_plot
+ Module
+# Source files and their labels
+/home/amov/opencv_build/opencv_contrib-4.7.0/modules/plot/include/opencv2/plot.hpp
+ Extra
+ opencv_plot
+ Module
+/home/amov/opencv_build/opencv_contrib-4.7.0/modules/plot/src/plot.cpp
+ Extra
+ opencv_plot
+ Module
+/home/amov/opencv_build/opencv_contrib-4.7.0/modules/plot/src/precomp.hpp
+ Extra
+ opencv_plot
+ Module
+/home/amov/opencv_build/opencv-4.7.0/build/cvconfig.h
+/home/amov/opencv_build/opencv-4.7.0/build/opencv2/opencv_modules.hpp

@@ -1,0 +1,12 @@
+{
+    "/CameraNode/camera_id": 0,
+    "/CameraNode/use_v4l2": 1,
+    "/CameraNode/fourcc": "MJPG",
+    "/CameraNode/fps": 30,
+    "/CameraNode/width": 1024,
+    "/CameraNode/height": 768,
+    "/CalibrationNode/square_size": 24,
+    "/CalibrationNode/imw": 1024,
+    "/CalibrationNode/imh": 768,
+    "/CalibrationNode/output_file": "calib.json"
+}

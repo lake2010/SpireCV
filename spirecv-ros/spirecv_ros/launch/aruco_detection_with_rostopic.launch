@@ -1,0 +1,8 @@
+<launch>
+    <node pkg="spirecv_ros" type="aruco_detection_with_cv_bridge" name="aruco_detection" output="screen">
+        <param name="uav_id" type="int" value="1" />
+        <param name="camera_parameters" type="string" value="$(find spirecv_ros)/camera_params/calib_webcam_640x480.yaml" />
+        <param name="local_saving_path" type="string" value="$(find spirecv_ros)" />
+        <param name="input_image_topic" type="string" value="/spirecv/camera/rgb/image_raw" />
+    </node>
+</launch>

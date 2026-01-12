@@ -1,0 +1,16 @@
+{
+    "/CameraCppNode/camera_type": "MIPI",
+    "/CameraCppNode/camera_id": 0,
+    "/CameraCppNode/use_v4l2": 1,
+    "/CameraCppNode/fourcc": "MJPG",
+    "/CameraCppNode/camera_ip": "192.168.2.64",
+    "/CameraCppNode/fps": 30,
+    "/CameraCppNode/width": 1280,
+    "/CameraCppNode/height": 720,
+    "/CameraCppNode/frame_id": "camera",
+    "/CameraCppNode/camera_matrix": [775.08569093, 0.0, 578.64894543, 0.0, 764.40240624, 393.02655515, 0.0, 0.0, 1.0],
+    "/CameraCppNode/distortion_coefficients": [0.07637484, -0.09074819, 0.00268185, 0.0007026, 0.03910658],
+    "/CameraCppNode/rectification": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "/CameraCppNode/projection": [775.08569093, 0, 578.64894543, 0, 0, 764.40240624, 393.02655515, 0, 0, 0, 1, 0]
+
+}
